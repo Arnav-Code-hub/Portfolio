@@ -21,8 +21,8 @@ export const profile = {
   // Leave a link empty ("") to hide it everywhere.
   links: {
     github: "https://github.com/Arnav-Code-hub",
-    linkedin: "", // TODO: add your LinkedIn URL
-    email: "", // TODO: add your email address
+    linkedin: "https://www.linkedin.com/in/arnav-agarwal-727323375",
+    email: "arnav.link.git@gmail.com",
     resume: "", // TODO: put your PDF at public/resume.pdf, then set this to "/resume.pdf"
   },
 
@@ -68,6 +68,8 @@ export const profile = {
       "dsa in c. one problem at a time.",
       "the pointers know what they did.",
       "a finalist at hacktoberfest hackbuilds.",
+      "top 8 of 400+ teams at codered ctf.",
+      "the flags never stood a chance.",
       "second place at webverse.",
       "he remembers who came first.",
       "he is not bitter. he is compiling.",
