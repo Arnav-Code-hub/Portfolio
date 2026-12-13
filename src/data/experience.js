@@ -24,18 +24,18 @@ export const experience = [
   {
     kind: "honour",
     start: "",
-    end: "2026",
-    title: "top 8 of 400+ teams, codered ctf",
-    org: "compsoc, ieee nitk student branch",
-    note: "capture the flag competition. team arnav.link.git.",
-  },
-  {
-    kind: "honour",
-    start: "",
     end: "oct 2026",
     title: "top 40 finalist team, hacktober hackdays",
     org: "shebuilds foundation",
     note: "grand finale, 31 october 2026.",
+  },
+  {
+    kind: "honour",
+    start: "",
+    end: "sep 2026",
+    title: "2nd place, webverse hackathon",
+    org: "modern college",
+    note: "19 september 2026. team real spidey.",
   },
   {
     kind: "honour",
@@ -48,9 +48,9 @@ export const experience = [
   {
     kind: "honour",
     start: "",
-    end: "", // TODO: add the year
-    title: "2nd place, webverse hackathon",
-    org: "modern college",
-    note: "",
+    end: "jul 2026",
+    title: "top 8 of 400+ teams, codered ctf",
+    org: "compsoc, ieee nitk student branch",
+    note: "capture the flag competition. team arnav.link.git.",
   },
 ];
