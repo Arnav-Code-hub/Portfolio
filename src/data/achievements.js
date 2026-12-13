@@ -10,8 +10,8 @@
 
 export const achievements = [
   { title: "codered 2026 ctf", tags: ["ieee nitk", "top 8 of 400+ teams"], short: "top 8" },
-  { title: "hacktoberfest hackbuilds", tags: ["finalist"], short: "finalist" },
-  { title: "smart india hackathon", tags: ["top 75 teams", "chatbot developer"], short: "top 75" },
+  { title: "hacktober hackdays", tags: ["shebuilds", "top 40 finalist team"], short: "top 40" },
+  { title: "internal smart india hackathon", tags: ["vit pune", "winners"], short: "winners" },
   { title: "webverse hackathon", tags: ["modern college", "2nd place"], short: "2nd" },
   { title: "cresedence consultancies", tags: ["app dev intern"], short: "intern" },
   // TODO: add more achievements here
