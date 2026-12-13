@@ -1,0 +1,48 @@
+// Projects on the Work page. `repo` and `live` are optional; leave them out to hide the link.
+
+const gh = "https://github.com/Arnav-Code-hub/";
+
+export const projects = [
+  {
+    name: "quizorbit",
+    blurb: "an anime and sports quiz. 203 questions, a daily challenge, a 20-second timer, english and hindi.",
+    stack: ["flutter", "dart", "firebase"],
+    repo: gh + "GDG-APP-DEV-PREREQUISITES",
+    live: "https://quizorbit-gdg-26.web.app",
+  },
+  {
+    name: "council-ai",
+    blurb: "five reviewers critique a student project and hand back a pdf report. it does not run your code.",
+    stack: ["python", "sqlite", "docker"],
+    repo: gh + "COUNCIL-AI",
+  },
+  {
+    name: "doc_rag_llm",
+    blurb: "a chatbot that answers from your pdfs, cites the page, and says so when it does not know. a prototype.",
+    stack: ["fastapi", "qdrant", "streamlit"],
+    repo: gh + "DOC_RAG_LLM",
+  },
+  {
+    name: "jeevan",
+    blurb: "a smart india hackathon portal that turns citizen issue reports into student projects. early days.",
+    stack: ["nestjs", "postgresql", "expo"],
+    repo: gh + "Jannmang_2.0",
+  },
+  {
+    name: "aura 2.0",
+    blurb: "an outfit recommender with a 3d preview and a wardrobe. it has opinions.",
+    stack: ["next.js", "three.js"],
+    repo: gh + "AURA_2.0",
+  },
+  {
+    name: "safety vault",
+    blurb: "an encrypted vault for android, sealed with the android keystore.",
+    stack: ["kotlin", "jetpack compose", "keystore"],
+  },
+  {
+    name: "dsa in c",
+    blurb: "linked lists, stacks, queues and leetcode, one problem at a time.",
+    stack: ["c"],
+    repo: gh + "DS_PRACTICE",
+  },
+];

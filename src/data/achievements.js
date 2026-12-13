@@ -1,0 +1,24 @@
+// The ledger. Add an achievement by adding one object to this array.
+// The ledger rows, the small list in the black act, and the "[03] in total" count update on their own.
+//
+// Template:
+//   { title: "event or organisation", tags: ["where", "what you did or won"], short: "1st" },
+//
+// title: the big text on the row
+// tags:  one to three small boxes on the right
+// short: a few characters for the compact list in the first act
+
+export const achievements = [
+  { title: "hacktoberfest hackbuilds", tags: ["finalist"], short: "finalist" },
+  { title: "smart india hackathon", tags: ["top 75 teams", "chatbot developer"], short: "top 75" },
+  { title: "webverse hackathon", tags: ["modern college", "2nd place"], short: "2nd" },
+  { title: "cresedence consultancies", tags: ["app dev intern"], short: "intern" },
+  // TODO: add more achievements here
+];
+
+// Dashed placeholder rows shown after the real ones. Remove entries as you fill the list above,
+// or set this to [] to hide them.
+export const reservedSlots = [
+  { title: "your next win goes here", tags: ["slot reserved"] },
+  { title: "and the one after that", tags: ["slot reserved"] },
+];
