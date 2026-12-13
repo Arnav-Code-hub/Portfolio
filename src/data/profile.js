@@ -62,6 +62,8 @@ export const profile = {
       "a chatbot that reads pdfs and cites its pages.",
       "when it does not know, it says so.",
       "rare, in this business.",
+      "eyewear that counts your blinks.",
+      "the patent office published it.",
       "a civic portal for smart india hackathon.",
       "citizens report. students build.",
       "his team won the internal round.",

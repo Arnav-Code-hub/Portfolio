@@ -1,4 +1,5 @@
 // Projects on the Work page. `repo` and `live` are optional; leave them out to hide the link.
+// `status` is an optional short label shown when a project has no public link.
 
 const gh = "https://github.com/Arnav-Code-hub/";
 
@@ -9,6 +10,12 @@ export const projects = [
     stack: ["flutter", "dart", "firebase"],
     repo: gh + "GDG-APP-DEV-PREREQUISITES",
     live: "https://quizorbit-gdg-26.web.app",
+  },
+  {
+    name: "ocular burnout detector",
+    blurb: "eyewear that tracks your blink rate with an infrared sensor and warns you about eye strain through a web app. co-inventor on the published patent application.",
+    stack: ["infrared sensor", "bluetooth low energy", "pwa"],
+    status: "patent application published", // shown where the links would be
   },
   {
     name: "council-ai",

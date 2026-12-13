@@ -1,6 +1,6 @@
 // The timeline on the About and Quick view pages, newest first.
 //
-// kind:  "education" | "work" | "honour"
+// kind:  "education" | "work" | "honour" | "patent"
 // start: a year or "mon yyyy". Leave "" if there is no start date to show.
 // end:   a year, "mon yyyy" or "now". Leave "" to show no date at all.
 
@@ -28,6 +28,14 @@ export const experience = [
     title: "top 40 finalist team, hacktober hackdays",
     org: "shebuilds foundation",
     note: "grand finale, 31 october 2026.",
+  },
+  {
+    kind: "patent",
+    start: "",
+    end: "oct 2026",
+    title: "patent application published, ocular burnout detector",
+    org: "co-inventor. applicant: vishwakarma institute of technology, pune",
+    note: "indian patent application 202621087561 a. filed 17 july 2026, published 16 october 2026.",
   },
   {
     kind: "honour",
