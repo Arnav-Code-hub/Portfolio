@@ -1,0 +1,9 @@
+.scroll-hint {
+  position: absolute;
+  z-index: 4;
+  right: var(--gutter-r);
+  bottom: calc(var(--bar-h) + 12px);
+  color: var(--fg);
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
+}

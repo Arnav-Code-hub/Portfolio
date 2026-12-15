@@ -1,0 +1,56 @@
+.top-hud {
+  position: absolute;
+  z-index: 4;
+  top: 12px;
+  left: var(--gutter-l);
+  right: var(--gutter-r);
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  color: var(--fg);
+  pointer-events: none;
+}
+
+.top-hud p {
+  margin: 0;
+}
+
+.top-hud p + p {
+  text-align: right;
+}
+
+.top-hud p + p span {
+  display: block;
+}
+
+/* The row under the name: cursor coordinates, then the quick view link. */
+.top-hud-tools {
+  position: absolute;
+  z-index: 4;
+  top: 60px;
+  left: var(--gutter-l);
+  display: flex;
+  align-items: stretch;
+  gap: 6px;
+  color: var(--fg);
+  pointer-events: none;
+}
+
+.top-hud-tools .cursor-readout {
+  position: static;
+}
+
+.top-hud-quick {
+  padding: 2px 8px;
+  border: 1px solid var(--fg);
+  background: var(--fg);
+  color: var(--bg);
+  font-weight: 700;
+  text-decoration: none;
+  pointer-events: auto;
+}
+
+.top-hud-quick:hover {
+  background: var(--bg);
+  color: var(--fg);
+}

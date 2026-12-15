@@ -1,0 +1,16 @@
+.skip-link {
+  position: fixed;
+  z-index: 40;
+  top: 8px;
+  left: var(--gutter-l);
+  padding: 8px 12px;
+  background: var(--white);
+  color: var(--black);
+  font-size: 12px;
+  text-decoration: none;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: none;
+}
