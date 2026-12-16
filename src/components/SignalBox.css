@@ -1,0 +1,26 @@
+.signal-box {
+  position: absolute;
+  left: var(--gutter-l);
+  bottom: calc(var(--bar-h) + 36px);
+  width: 170px;
+  padding: 8px 10px;
+  border: 1px solid var(--grey);
+  background: var(--bg);
+}
+
+.signal-box b {
+  color: var(--red);
+  animation: signal-blink 1s steps(2) infinite;
+}
+
+@keyframes signal-blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .signal-box b {
+    animation: none;
+  }
+}

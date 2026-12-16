@@ -1,0 +1,8 @@
+.marquee {
+  position: absolute;
+  top: 72%;
+  left: 0;
+  white-space: nowrap;
+  font-size: min(11vh, 12vw);
+  will-change: transform;
+}

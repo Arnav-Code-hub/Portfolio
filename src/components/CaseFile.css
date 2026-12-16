@@ -1,0 +1,42 @@
+.case-col {
+  position: absolute;
+  top: 0;
+  width: min(30vw, 340px);
+  text-align: center;
+  will-change: transform;
+}
+
+.case-col-left {
+  left: 5vw;
+}
+
+.case-col-right {
+  right: 5vw;
+}
+
+.case-col p {
+  margin: 0 0 1.5em;
+}
+
+/* Ragged indents, so the column reads like a typed report. */
+.case-col p:nth-child(3n) {
+  transform: translateX(14%);
+}
+.case-col p:nth-child(4n + 1) {
+  transform: translateX(-12%);
+}
+
+.case-col p:first-child {
+  color: var(--red);
+  font-weight: 700;
+}
+
+@media (max-width: 700px) {
+  .case-col-right {
+    display: none;
+  }
+  .case-col-left {
+    left: 4vw;
+    width: 46vw;
+  }
+}

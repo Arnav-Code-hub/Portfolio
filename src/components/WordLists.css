@@ -1,0 +1,21 @@
+.words {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 150px;
+  will-change: transform;
+}
+
+.words-a {
+  margin-left: -160px;
+  text-align: right;
+}
+
+.words-b {
+  margin-left: 10px;
+  text-align: left;
+}
+
+.words span {
+  display: block;
+}

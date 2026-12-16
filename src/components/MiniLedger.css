@@ -1,0 +1,29 @@
+.mini-ledger {
+  position: absolute;
+  z-index: 1;
+  top: 64px;
+  right: var(--gutter-r);
+  width: min(34vw, 300px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background: var(--bg);
+}
+
+.mini-ledger li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  border-top: 1px solid var(--grey);
+  padding: 3px 0;
+}
+
+.mini-ledger-total {
+  color: var(--dim);
+}
+
+@media (max-width: 700px) {
+  .mini-ledger {
+    display: none;
+  }
+}
