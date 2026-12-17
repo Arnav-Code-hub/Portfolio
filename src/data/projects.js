@@ -5,6 +5,13 @@ const gh = "https://github.com/Arnav-Code-hub/";
 
 export const projects = [
   {
+    name: "briefready",
+    blurb: "turns a vague project request into an editable brief: confirmed requirements, unclear wording and missing decisions, each quoting the requester, plus a deliverables checklist and client questions. top contributor (55 of 78 commits).",
+    stack: ["python", "fastapi", "typescript", "react"],
+    repo: "https://github.com/RealSpidey69/BriefReady",
+    live: "https://briefready-rosy-five.vercel.app",
+  },
+  {
     name: "quizorbit",
     blurb: "an anime and sports quiz. 203 questions, a daily challenge, a 20-second timer, english and hindi.",
     stack: ["flutter", "dart", "firebase"],

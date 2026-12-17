@@ -1,6 +1,6 @@
 // The timeline on the About and Quick view pages, newest first.
 //
-// kind:  "education" | "work" | "honour" | "patent"
+// kind:  "education" | "work" | "club" | "honour" | "patent"
 // start: a year or "mon yyyy". Leave "" if there is no start date to show.
 // end:   a year, "mon yyyy" or "now". Leave "" to show no date at all.
 
@@ -19,6 +19,31 @@ export const experience = [
     end: "2029",
     title: "information technology", // TODO: add the degree name, for example "b.tech, information technology"
     org: "vishwakarma institute of technology, pune",
+    note: "",
+  },
+  // Clubs. TODO: add start dates and any other clubs from LinkedIn.
+  {
+    kind: "club",
+    start: "",
+    end: "now",
+    title: "contributor, aws student builder group",
+    org: "aws sbg, vit pune",
+    note: "built the team section of vcloudops, the club's cloud and devops community portal: carousel, horizontal navigation and mobile layout (8 commits, react + vite, oct 2026).",
+  },
+  {
+    kind: "club",
+    start: "",
+    end: "now",
+    title: "training and workshop coordinator, ar/vr sig",
+    org: "special interest group (ar/vr), vit pune",
+    note: "runs training sessions and workshops on unity and immersive tech.",
+  },
+  {
+    kind: "club",
+    start: "",
+    end: "now",
+    title: "member, abhivriddhi",
+    org: "student training and development committee, vit pune",
     note: "",
   },
   {
