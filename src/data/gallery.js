@@ -11,7 +11,7 @@ export const skillLevels = [
   {
     level: "built with",
     note: "used to build a complete project.",
-    items: ["react", "next.js", "three.js", "typescript", "python", "fastapi", "c", "tailwind css"], // adjust
+    items: ["c", "python", "java", "unity", "react", "next.js", "three.js", "typescript", "fastapi", "tailwind css"], // adjust
   },
   {
     level: "learning",

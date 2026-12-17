@@ -18,6 +18,12 @@ export const projects = [
     status: "patent application published", // shown where the links would be
   },
   {
+    name: "vr hand-tracking glove",
+    blurb: "a glove with five flex sensors and an mpu6050 that moves a rigged 3d hand in unity in real time, streamed over serial from an arduino nano. ar/vr sig work.",
+    stack: ["unity", "c#", "arduino"],
+    repo: gh + "RA_ONE-2026-10-18_15-45-59",
+  },
+  {
     name: "council-ai",
     blurb: "five reviewers critique a student project and hand back a pdf report. it does not run your code.",
     stack: ["python", "sqlite", "docker"],

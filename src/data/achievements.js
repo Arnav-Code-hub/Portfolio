@@ -16,11 +16,12 @@ export const achievements = [
   { title: "webverse hackathon", tags: ["modern college", "2nd place"], short: "2nd" }, // sep 2026
   { title: "internal smart india hackathon", tags: ["vit pune", "winners"], short: "winners" }, // sep 2026
   { title: "codered 2026 ctf", tags: ["ieee nitk", "top 8 of 400+ teams"], short: "top 8" }, // jul 2026
+  { title: "first tech challenge india", tags: ["2022–23", "top 10"], short: "top 10" }, // 2023
   // TODO: add more achievements here, keeping the newest at the top
 ];
 
-// Dashed placeholder rows shown after the real ones. Remove entries as you fill the list above,
-// or set this to [] to hide them.
-export const reservedSlots = [
-  { title: "your next win goes here", tags: ["slot reserved"] },
-];
+// Dashed placeholder rows shown after the real ones. Off now that the ledger is full:
+// 7 rows is the most that fits on a short laptop screen. Add one back here, for example
+//   { title: "your next win goes here", tags: ["slot reserved"] },
+// only if you remove a row above.
+export const reservedSlots = [];

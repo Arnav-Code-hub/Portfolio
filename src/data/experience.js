@@ -61,4 +61,20 @@ export const experience = [
     org: "compsoc, ieee nitk student branch",
     note: "capture the flag competition. team arnav.link.git.",
   },
+  {
+    kind: "honour",
+    start: "2022",
+    end: "2023",
+    title: "top 10, first tech challenge india championship",
+    org: "shree shiv chhatrapati sports complex, balewadi, pune",
+    note: "robotics championship, 2022–23 season.",
+  },
+  {
+    kind: "honour",
+    start: "",
+    end: "2016",
+    title: "top 3, sof international mathematics olympiad",
+    org: "science olympiad foundation",
+    note: "nationwide.",
+  },
 ];
