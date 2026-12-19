@@ -1,0 +1,15 @@
+.manifesto {
+  position: absolute;
+  left: max(16px, 6vw);
+  bottom: calc(var(--bar-h) + 30px);
+  max-width: min(60ch, calc(100% - 32px));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.manifesto li {
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  padding: 3px 0;
+}

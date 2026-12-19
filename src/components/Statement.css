@@ -1,0 +1,14 @@
+.statement {
+  position: absolute;
+  inset: 8vh 0 auto;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: var(--red);
+  font-size: min(15vw, 19vh);
+}
+
+.statement span {
+  visibility: hidden;
+}

@@ -1,0 +1,68 @@
+.ledger {
+  position: absolute;
+  left: max(16px, 6vw);
+  top: 14vh;
+  width: min(50vw, 700px);
+  max-height: calc(86vh - var(--bar-h) - 24px);
+  overflow: hidden;
+}
+
+.ledger h2 {
+  margin: 0 0 12px;
+  font: 400 10px/1.5 var(--font);
+}
+
+.ledger-row {
+  display: grid;
+  grid-template-columns: 1fr auto 30px;
+  gap: 14px;
+  align-items: center;
+  padding: clamp(8px, 1.8vh, 13px) 0; /* tighter on short screens, so every row fits */
+  border-top: 1px solid var(--fg);
+  clip-path: inset(0 calc((1 - var(--reveal, 0)) * 100%) 0 0);
+}
+
+.ledger-row b {
+  min-width: 0;
+  font-size: clamp(17px, 2.5vw, 30px);
+  font-stretch: 75%;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.ledger-row span {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.ledger-row i {
+  padding: 3px 6px;
+  border: 1px solid var(--fg);
+  font-style: normal;
+  white-space: nowrap;
+}
+
+.ledger-row em {
+  font-style: normal;
+  font-weight: 700;
+  text-align: right;
+}
+
+.ledger-row.is-reserved {
+  border-top-style: dashed;
+  color: var(--dim);
+}
+
+.ledger-row.is-reserved i {
+  border-style: dashed;
+  border-color: var(--dim);
+}
+
+@media (max-width: 700px) {
+  .ledger {
+    left: 16px;
+    width: calc(100% - 32px);
+  }
+}

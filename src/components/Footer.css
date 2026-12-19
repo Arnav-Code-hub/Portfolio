@@ -1,0 +1,25 @@
+.footer {
+  position: absolute;
+  inset: 0;
+  padding: 0 var(--gutter-r) var(--bar-h) var(--gutter-l);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  text-align: center;
+}
+
+.footer h2 {
+  margin: 0;
+  font-size: min(10.5vw, 20vh);
+}
+
+.footer > p {
+  margin: 0;
+  font-size: 11px;
+}
+
+.footer .contact {
+  margin-top: 8px;
+}

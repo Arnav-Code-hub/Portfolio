@@ -1,0 +1,73 @@
+.contact {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 12px;
+  pointer-events: auto;
+}
+
+.contact-center {
+  align-items: center;
+  text-align: center;
+}
+
+.contact p {
+  margin: 0;
+}
+
+.contact-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* The "available" dot. White ring so it reads on black, white and red alike. */
+.contact-status i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--green);
+  box-shadow: 0 0 0 2px var(--fg);
+}
+
+.contact-email,
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 18px;
+  text-transform: none;
+}
+
+.contact-center .contact-email,
+.contact-center .contact-links {
+  justify-content: center;
+}
+
+.contact-email a {
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+.contact button {
+  min-width: 78px;
+  padding: 5px 10px;
+  border: 1px solid var(--fg);
+  background: none;
+  color: var(--fg);
+  font-size: 10px;
+}
+
+.contact button:hover {
+  background: var(--fg);
+  color: var(--bg);
+}
+
+.contact-resume {
+  padding: 4px 9px;
+  background: var(--fg);
+  color: var(--bg);
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 10px;
+}
