@@ -1,0 +1,71 @@
+.skills-group {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 16px;
+  padding: 16px 0;
+  border-top: 1px solid var(--fg);
+}
+
+.skills-head h3 {
+  margin: 6px 0 4px;
+  font: 700 10px/1.5 var(--font);
+}
+
+.skills-head p {
+  margin: 0;
+  color: var(--dim);
+  text-transform: none;
+  font-size: 11px;
+}
+
+.skills-group ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 22px;
+}
+
+.skills-group li {
+  font-size: clamp(24px, 4.6vw, 56px);
+  line-height: 1;
+}
+
+.skills-group li:hover {
+  color: var(--red);
+}
+
+/* Compact: small boxed tags. */
+.skills.is-compact .skills-group {
+  grid-template-columns: 90px minmax(0, 1fr);
+  padding: 8px 0;
+  border-top: 0;
+}
+
+.skills.is-compact .skills-head h3 {
+  margin: 4px 0 0;
+}
+
+.skills.is-compact ul {
+  gap: 6px;
+}
+
+.skills.is-compact li {
+  padding: 3px 6px;
+  border: 1px solid var(--fg);
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.skills.is-compact li:hover {
+  color: inherit;
+}
+
+@media (max-width: 700px) {
+  .skills-group,
+  .skills.is-compact .skills-group {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+}

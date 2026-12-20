@@ -1,0 +1,31 @@
+.not-found {
+  background-image: radial-gradient(rgba(0, 0, 0, 0.22) 1px, transparent 1.4px);
+  background-size: 7px 7px;
+}
+
+.not-found-code {
+  margin: 0 0 16px;
+  font-size: min(46vw, 62vh);
+  font-variant-numeric: tabular-nums;
+}
+
+.not-found-line {
+  margin: 0 0 6px;
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+
+.not-found a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 6px 10px;
+  background: var(--white);
+  color: var(--red-surface);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.not-found a:hover {
+  background: var(--black);
+  color: var(--white);
+}

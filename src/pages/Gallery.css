@@ -1,0 +1,38 @@
+.gallery {
+  background-image: radial-gradient(var(--pale) 1px, transparent 1.4px);
+  background-size: 7px 7px;
+}
+
+.gallery-shots {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.gallery-shots figure {
+  margin: 0;
+}
+
+.gallery-shots img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.414;
+  object-fit: cover;
+  border: 1px solid var(--fg);
+  transition: transform 0.2s ease;
+}
+
+.gallery-shots a:hover img {
+  transform: translate(-3px, -3px);
+  box-shadow: 3px 3px 0 var(--red);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gallery-shots img {
+    transition: none;
+  }
+}
+
+.gallery-shots figcaption {
+  margin-top: 6px;
+}

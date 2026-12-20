@@ -1,0 +1,87 @@
+.work-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.work-row {
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr) minmax(0, 260px);
+  gap: 16px;
+  align-items: start;
+  padding: 18px 0;
+  border-top: 1px solid var(--grey);
+}
+
+.work-row:hover {
+  border-top-color: var(--red);
+}
+
+.work-row:hover h2 {
+  color: var(--red);
+}
+
+.work-num {
+  padding-top: 6px;
+  font-variant-numeric: tabular-nums;
+}
+
+.work-main h2 {
+  margin: 0 0 8px;
+  font-size: clamp(24px, 4.4vw, 52px);
+}
+
+.work-main p {
+  margin: 0;
+  max-width: 62ch;
+  font-size: 11px;
+  color: var(--dim);
+}
+
+.work-side {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+  padding-top: 6px;
+}
+
+.work-side p {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.work-stack i {
+  padding: 3px 6px;
+  border: 1px solid var(--grey);
+  font-style: normal;
+  white-space: nowrap;
+}
+
+.work-links a {
+  padding: 3px 8px;
+  background: var(--fg);
+  color: var(--bg);
+  text-decoration: none;
+}
+
+.work-links a:hover {
+  background: var(--red);
+  color: var(--white);
+}
+
+@media (max-width: 700px) {
+  .work-row {
+    grid-template-columns: 28px minmax(0, 1fr);
+  }
+  .work-side {
+    grid-column: 2;
+    align-items: flex-start;
+  }
+  .work-side p {
+    justify-content: flex-start;
+  }
+}
