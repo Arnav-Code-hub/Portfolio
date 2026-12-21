@@ -1,0 +1,105 @@
+.quick {
+  padding-top: 40px;
+}
+
+.quick-inner {
+  max-width: 820px;
+}
+
+.quick-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.quick-head h1 {
+  margin: 0 0 8px;
+  font-size: clamp(36px, 8vw, 76px);
+}
+
+.quick-head p {
+  margin: 0;
+  font-size: 11px;
+}
+
+.quick-show {
+  padding: 6px 10px;
+  background: var(--red-surface);
+  color: var(--white);
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.quick-show:hover {
+  background: var(--black);
+}
+
+.quick-bio {
+  margin: 24px 0 0;
+  max-width: 62ch;
+  font-size: 15px;
+  line-height: 1.6;
+  text-transform: none;
+}
+
+.quick-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.quick-list li {
+  display: grid;
+  grid-template-columns: minmax(0, 240px) minmax(0, 1fr) auto;
+  gap: 16px;
+  align-items: baseline;
+  padding: 10px 0;
+  border-top: 1px solid var(--fg);
+}
+
+.quick-list b {
+  font-size: 12px;
+}
+
+.quick-plain {
+  text-transform: none;
+  font-size: 12px;
+}
+
+.quick-links {
+  display: flex;
+  gap: 6px;
+}
+
+.quick-links a {
+  padding: 2px 8px;
+  background: var(--fg);
+  color: var(--bg);
+  text-decoration: none;
+}
+
+.quick-links i {
+  padding: 2px 8px;
+  border: 1px solid var(--fg);
+  font-style: normal;
+  white-space: nowrap;
+}
+
+.quick-links a:hover {
+  background: var(--red);
+  color: var(--white);
+}
+
+.quick-more {
+  margin: 10px 0 0;
+}
+
+@media (max-width: 700px) {
+  .quick-list li {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+  }
+}

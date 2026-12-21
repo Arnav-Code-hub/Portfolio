@@ -1,0 +1,15 @@
+/* The track sets how long the scroll is. Make it taller for a slower site. */
+.home-track {
+  display: block;
+  height: 1030vh;
+}
+
+.home-stage {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--fg);
+}
