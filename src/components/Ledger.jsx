@@ -7,16 +7,23 @@ import { LAYERS } from "../lib/timeline.js";
 import { achievements, reservedSlots } from "../data/achievements.js";
 import "./Ledger.css";
 
-const STAGGER = 0.025; // scroll distance between one row starting and the next
+const STAGGER = 0.025; // most scroll distance between one row starting and the next
+const WIPE = 0.035; // scroll distance one row takes to wipe in
+const HOLD = 0.03; // all rows stay fully shown for this long before the section fades out
 
 export default function Ledger() {
   const layer = useRef(null);
   const rows = [...achievements, ...reservedSlots.map((s) => ({ ...s, reserved: true }))];
 
+  // The gap between rows shrinks as rows are added, so the last row always finishes
+  // wiping in before the ledger fades out, however many achievements there are.
+  const start = LAYERS.ledger[0] + 0.01;
+  const room = LAYERS.ledger[1] - HOLD - WIPE - start;
+  const stagger = rows.length > 1 ? Math.min(STAGGER, room / (rows.length - 1)) : 0;
+
   useLayer(layer, LAYERS.ledger, (f) => {
-    const start = LAYERS.ledger[0] + 0.01;
     layer.current.querySelectorAll(".ledger-row").forEach((row, i) => {
-      row.style.setProperty("--reveal", ease(span(f.p, start + i * STAGGER, start + 0.035 + i * STAGGER)));
+      row.style.setProperty("--reveal", ease(span(f.p, start + i * stagger, start + WIPE + i * stagger)));
     });
   });
 

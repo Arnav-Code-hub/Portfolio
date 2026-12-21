@@ -18,8 +18,15 @@ import { AVATAR, SUN } from "../lib/timeline.js";
 import "./AvatarScene.css";
 
 const SRC = "/avatar.jpg";
-const GRID = 230; // points per side
-const BLUR = 4; // depth smoothing radius, in grid cells
+
+// Phones get a lighter avatar: about 40% of the dots (each drawn bigger, so it looks the same)
+// and a lower pixel ratio, so scrolling stays smooth on a mid-range phone.
+const PHONE = typeof window !== "undefined" && window.matchMedia("(max-width: 700px)").matches;
+const FULL_GRID = 230;
+const GRID = PHONE ? 150 : FULL_GRID; // points per side
+const DOT_SCALE = FULL_GRID / GRID; // bigger dots when there are fewer of them
+const MAX_PIXEL_RATIO = PHONE ? 1.5 : 2;
+const BLUR = Math.max(2, Math.round((4 * GRID) / FULL_GRID)); // depth smoothing radius, in grid cells
 
 const VERTEX = `
 attribute vec4 aData; // x: brightness, y: is red, z and w: random
@@ -139,7 +146,7 @@ export default function AvatarScene() {
       setFlat(true);
       return;
     }
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, MAX_PIXEL_RATIO));
     const scene = new Scene();
     const camera = new PerspectiveCamera(35, 1, 0.1, 50);
     camera.position.z = 4.4;
@@ -212,7 +219,13 @@ export default function AvatarScene() {
     u.uScatter.value = reduceMotion() ? 0 : kf(p, AVATAR.scatter);
     u.uMode.value = f.act === "black" ? 0 : 1;
     u.uDepth.value = kf(p, AVATAR.depth);
-    u.uSize.value = 0.0155 * h * s.renderer.getPixelRatio() * scale;
+    u.uSize.value = 0.0155 * h * s.renderer.getPixelRatio() * scale * DOT_SCALE;
+
+    // On tall phone screens the ledger and timeline fill the whole screen, so the avatar
+    // and its sun fade out behind them instead of covering the text.
+    const behind = camera.aspect < 1 ? kf(p, AVATAR.phoneFade) : 0;
+    s.renderer.domElement.style.opacity = String(1 - behind);
+    sun.style.opacity = String(1 - behind);
     if (f.act === "red") u.uPaper.value.setRGB(0.78, 0.11, 0.08);
     else u.uPaper.value.setRGB(0.74, 0.74, 0.74);
     points.updateMatrixWorld();

@@ -65,4 +65,18 @@
     left: 16px;
     width: calc(100% - 32px);
   }
+  /* Phones: tags sit under the title, so a long title never runs into them. */
+  .ledger-row {
+    grid-template-columns: minmax(0, 1fr) 24px;
+    row-gap: 6px;
+  }
+  .ledger-row span {
+    grid-row: 2;
+    grid-column: 1;
+    justify-content: flex-start;
+  }
+  .ledger-row em {
+    grid-row: 1;
+    grid-column: 2;
+  }
 }
