@@ -91,19 +91,11 @@ This needs Python with Pillow (`pip install pillow`).
 
 `scripts/fetch-github.mjs` runs before every build and writes `src/data/github.json`.
 
-- **Without a token** it reads public data: your repository count and the five most recently pushed repositories.
-- **With a token** it also reads your contribution total for the last year, which is the big number in the white act. Without a token that number stays at the last saved value (288).
+- It reads public data: your repository count, the five most recently pushed repositories, and your contribution total for the last year (the big number in the white act), taken from the public contribution graph on your profile. No token or Vercel setting is needed.
+- **Optional:** if a `GITHUB_TOKEN` environment variable is set, the contribution total comes from GitHub's official API instead. Never put a token in the code or commit it.
 - **If GitHub cannot be reached** it keeps the saved file and the build carries on.
 
-To turn on the live contribution total:
-
-1. On GitHub, go to **Settings > Developer settings > Personal access tokens > Fine-grained tokens** and generate a token with no extra permissions. Public read access is enough.
-2. In Vercel, open the project's **Settings > Environment Variables** and add `GITHUB_TOKEN` with that token as the value.
-3. Redeploy.
-
-The numbers refresh only when the site is rebuilt. To keep them fresh without pushing code, create a **Deploy Hook** in Vercel (**Settings > Git**) and call it on a schedule, for example weekly.
-
-Never put the token in the code or commit it.
+The numbers refresh only when the site is rebuilt, which happens on every push. To refresh them without pushing code, create a **Deploy Hook** in Vercel (**Settings > Git**) and call it on a schedule, for example weekly.
 
 ## Share card and search engines
 

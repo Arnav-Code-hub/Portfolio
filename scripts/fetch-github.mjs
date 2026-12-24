@@ -1,7 +1,8 @@
 // Refreshes src/data/github.json before every build ("prebuild" in package.json).
 //
 // Without a token it reads public data only: the repository count and the most recently pushed repos.
-// With GITHUB_TOKEN set it also reads the contribution total for the last year.
+// The contribution total for the last year comes from the public contribution graph, or from
+// the GraphQL API when GITHUB_TOKEN is set. Neither needs anything set up on Vercel.
 // If GitHub cannot be reached, the saved file is kept and the build carries on.
 
 import { readFile, writeFile } from "node:fs/promises";
@@ -25,9 +26,22 @@ async function get(path) {
   return res.json();
 }
 
-// Contribution totals are only available through the GraphQL API, which needs a token.
+// Without a token: read the total from the public contribution graph on the profile
+// ("392 contributions in the last year"). Same number, no login needed.
+async function publicContributionTotal() {
+  const res = await fetch(`https://github.com/users/${login}/contributions`, {
+    headers: { "User-Agent": "portfolio-build" },
+    signal: timeout(),
+  });
+  if (!res.ok) throw new Error(`GitHub answered ${res.status} for the contribution graph`);
+  const html = await res.text();
+  const m = html.match(/([\d,]+)\s+contributions?\s+in the last year/);
+  return m ? Number(m[1].replace(/,/g, "")) : null;
+}
+
+// With a token: the GraphQL API gives the same total officially.
 async function contributionTotal() {
-  if (!token) return null;
+  if (!token) return publicContributionTotal();
   const query = `query($login: String!) {
     user(login: $login) { contributionsCollection { contributionCalendar { totalContributions } } }
   }`;
@@ -84,7 +98,7 @@ try {
   await writeFile(OUT, JSON.stringify(data, null, 2) + "\n");
   console.log(
     `github stats: ${data.publicRepos} public repos, ${data.contributions} contributions (${
-      total != null ? "fresh" : "saved number; set GITHUB_TOKEN to refresh it"
+      total != null ? "fresh" : "saved number; GitHub did not answer"
     }).`
   );
 } catch (err) {

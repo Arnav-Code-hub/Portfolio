@@ -1,44 +1,44 @@
 {
-  "fetchedAt": "2026-12-05",
+  "fetchedAt": "2026-12-24",
   "login": "Arnav-Code-hub",
-  "publicRepos": 10,
-  "contributions": 288,
-  "contributionsSource": "saved",
+  "publicRepos": 14,
+  "contributions": 414,
+  "contributionsSource": "github",
   "recent": [
     {
-      "name": "DS_PRACTICE",
-      "url": "https://github.com/Arnav-Code-hub/DS_PRACTICE",
-      "language": "C",
-      "description": "This repository is for me practicing DSA can take a look but don't expect anything much out of the book I am currently practicing in C Language will soon move to C++ and JAVA Also I am Using this to keep some github activity as well While i am taking an break from building projects ",
-      "pushedAt": "2026-11-25"
+      "name": "AEGIS_CI_TEST",
+      "url": "https://github.com/Arnav-Code-hub/AEGIS_CI_TEST",
+      "language": "Python",
+      "description": null,
+      "pushedAt": "2026-12-23"
+    },
+    {
+      "name": "Portfolio",
+      "url": "https://github.com/Arnav-Code-hub/Portfolio",
+      "language": "JavaScript",
+      "description": "A scroll-driven portfolio with a 3D point-cloud avatar, built with React, Vite and three.js. Android, web, and DSA in C.",
+      "pushedAt": "2026-12-21"
+    },
+    {
+      "name": "RA_ONE-vr-hand-tracking-glove",
+      "url": "https://github.com/Arnav-Code-hub/RA_ONE-vr-hand-tracking-glove",
+      "language": "C#",
+      "description": null,
+      "pushedAt": "2026-12-17"
     },
     {
       "name": "LEET_CODE_PRAC.",
       "url": "https://github.com/Arnav-Code-hub/LEET_CODE_PRAC.",
       "language": "C",
       "description": null,
-      "pushedAt": "2026-11-24"
+      "pushedAt": "2026-12-12"
     },
     {
-      "name": "DM-CP",
-      "url": "https://github.com/Arnav-Code-hub/DM-CP",
-      "language": "HTML",
-      "description": "Discrete Mathematics route optimization using Warshall and Floyd-Warshall algorithms in C.",
-      "pushedAt": "2026-11-01"
-    },
-    {
-      "name": "GDG-APP-DEV-PREREQUISITES",
-      "url": "https://github.com/Arnav-Code-hub/GDG-APP-DEV-PREREQUISITES",
-      "language": "Dart",
-      "description": "QuizOrbit: Flutter Anime and Sports quiz for the GDG App Development prerequisites.",
-      "pushedAt": "2026-11-01"
-    },
-    {
-      "name": "RA_ONE-2026-10-18_15-45-59",
-      "url": "https://github.com/Arnav-Code-hub/RA_ONE-2026-10-18_15-45-59",
-      "language": "Wolfram Language",
-      "description": null,
-      "pushedAt": "2026-10-18"
+      "name": "EDI_2nd_yr_sem_1",
+      "url": "https://github.com/Arnav-Code-hub/EDI_2nd_yr_sem_1",
+      "language": "JavaScript",
+      "description": "Smart Crutch EDI prototype: ESP32 MQTT telemetry, local doctor accounts, and SQLite patient history.",
+      "pushedAt": "2026-12-10"
     }
   ]
 }
