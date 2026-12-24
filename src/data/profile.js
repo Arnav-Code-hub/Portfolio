@@ -9,7 +9,7 @@ export const profile = {
   timeZoneLabel: "gmt+5:30",
 
   // Plain-language summary, used on the About and Quick view pages and for search engines.
-  bio: "I build Android apps and web experiences. I am an app development intern at Cresedence Consultancies and an Information Technology student at VIT Pune, class of 2029.",
+  bio: "I build Android apps and web experiences, and I have just completed a six-month internship on smart factory automation at Credence Consultants. Information Technology student at VIT Pune, class of 2029.",
 
   // Shown next to a green dot in the contact block. Set to "" to hide it.
   status: "open to internships",

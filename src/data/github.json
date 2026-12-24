@@ -2,22 +2,22 @@
   "fetchedAt": "2026-12-24",
   "login": "Arnav-Code-hub",
   "publicRepos": 14,
-  "contributions": 414,
+  "contributions": 415,
   "contributionsSource": "github",
   "recent": [
+    {
+      "name": "Portfolio",
+      "url": "https://github.com/Arnav-Code-hub/Portfolio",
+      "language": "JavaScript",
+      "description": "A scroll-driven portfolio with a 3D point-cloud avatar, built with React, Vite and three.js. Android, web, and DSA in C.",
+      "pushedAt": "2026-12-24"
+    },
     {
       "name": "AEGIS_CI_TEST",
       "url": "https://github.com/Arnav-Code-hub/AEGIS_CI_TEST",
       "language": "Python",
       "description": null,
       "pushedAt": "2026-12-23"
-    },
-    {
-      "name": "Portfolio",
-      "url": "https://github.com/Arnav-Code-hub/Portfolio",
-      "language": "JavaScript",
-      "description": "A scroll-driven portfolio with a 3D point-cloud avatar, built with React, Vite and three.js. Android, web, and DSA in C.",
-      "pushedAt": "2026-12-21"
     },
     {
       "name": "RA_ONE-vr-hand-tracking-glove",

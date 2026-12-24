@@ -23,6 +23,7 @@ export const skillLevels = [
 // Screenshots. Put the image files in public/gallery/ and list them here, for example:
 //   { src: "/gallery/quizorbit.png", caption: "quizorbit, daily challenge" },
 export const shots = [
+  { src: "/gallery/internship-credence-2026.jpg", caption: "internship certificate, credence consultants. smart factory automation, 22 jun – 24 dec 2026" },
   { src: "/gallery/patent-ocular-burnout-detector.jpg", caption: "patent application 202621087561 a, ocular burnout detector. published 16 oct 2026" },
   { src: "/gallery/codered-2026.jpg", caption: "codered 2026 ctf, ieee nitk. top 8 of 400+ teams" },
   { src: "/gallery/hacktober-hackdays-2026.jpg", caption: "hacktober hackdays, shebuilds. top 40 finalist team, 31 oct 2026" },

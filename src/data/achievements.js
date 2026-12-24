@@ -9,8 +9,8 @@
 // short: a few characters for the compact list in the first act
 
 export const achievements = [
-  // Newest first. The internship is ongoing, so it leads.
-  { title: "cresedence consultancies", tags: ["app dev intern"], short: "intern" }, // now
+  // Newest first.
+  { title: "credence consultants", tags: ["intern", "smart factory automation"], short: "intern" }, // jun – dec 2026
   { title: "hacktober hackdays", tags: ["shebuilds", "top 40 finalist team"], short: "top 40" }, // oct 2026
   { title: "ocular burnout detector", tags: ["patent application published", "co-inventor"], short: "patent" }, // oct 2026
   { title: "webverse hackathon", tags: ["modern college", "2nd place"], short: "2nd" }, // sep 2026

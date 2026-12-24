@@ -7,11 +7,11 @@
 export const experience = [
   {
     kind: "work",
-    start: "", // TODO: add the month you started, for example "jun 2026"
-    end: "now",
-    title: "app development intern",
-    org: "cresedence consultancies",
-    note: "building and shipping mobile app features.", // TODO: say what you actually built
+    start: "jun 2026",
+    end: "dec 2026",
+    title: "intern, smart factory automation",
+    org: "credence consultants, pune (lean manufacturing consultants)",
+    note: "completed 22 june – 24 december 2026, guided by onkar kulkarni (director) and prof. dr. varsha karandikar.",
   },
   {
     kind: "education",
