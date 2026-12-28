@@ -13,7 +13,7 @@ export const achievements = [
   { title: "credence consultants", tags: ["intern", "smart factory automation"], short: "intern" }, // jun – dec 2026
   { title: "hacktober hackdays", tags: ["shebuilds", "top 40 finalist team"], short: "top 40" }, // oct 2026
   { title: "ocular burnout detector", tags: ["patent application published", "co-inventor"], short: "patent" }, // oct 2026
-  { title: "webverse hackathon", tags: ["modern college", "2nd place"], short: "2nd" }, // sep 2026
+  { title: "webverse hackathon", tags: ["modern college", "2nd place", "580+ teams"], short: "2nd" }, // sep 2026
   { title: "internal smart india hackathon", tags: ["vit pune", "winners"], short: "winners" }, // sep 2026
   { title: "codered 2026 ctf", tags: ["ieee nitk", "top 8 of 400+ teams"], short: "top 8" }, // jul 2026
   { title: "first tech challenge india", tags: ["2022–23", "top 10"], short: "top 10" }, // 2023
