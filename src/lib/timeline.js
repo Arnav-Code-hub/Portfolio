@@ -7,8 +7,8 @@ export const actAt = (p) => (p < ACT.flip ? "black" : p < ACT.red ? "white" : "r
 
 // The timeline section. The show pauses at progress `at` (the gap between the ledger and the
 // statement) while the timeline plays, then carries on. `span` is how much of the whole scroll
-// the timeline takes: 0.13 is 13%. Set span to 0 to remove the section.
-export const HOLD = { at: 0.81, span: 0.13 };
+// the timeline takes: 0.24 is 24%. Set span to 0 to remove the section.
+export const HOLD = { at: 0.81, span: 0.24 };
 
 // When each text layer is visible: [start, end].
 export const LAYERS = {

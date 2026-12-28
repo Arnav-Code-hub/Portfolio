@@ -17,6 +17,13 @@
   font: 400 10px/1.5 var(--font);
 }
 
+/* The window the list slides behind. 72px is the panel's heading, padding and a gap above the bar. */
+.tl-view {
+  max-height: calc(87vh - var(--bar-h) - 72px);
+  max-height: calc(100dvh - 13vh - var(--bar-h) - 72px);
+  overflow: hidden;
+}
+
 .tl ol {
   position: relative;
   margin: 0;

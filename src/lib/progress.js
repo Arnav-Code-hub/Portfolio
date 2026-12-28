@@ -69,7 +69,7 @@ function tick(now) {
   const se = scroller();
   const max = se.scrollHeight - window.innerHeight;
   if (frame.auto) {
-    autoY += (max * dt) / 52; // seconds for a full autoplay run
+    autoY += (max * dt) / 60; // seconds for a full autoplay run
     se.scrollTop = autoY;
     if (autoY >= max) setAuto(false);
   }

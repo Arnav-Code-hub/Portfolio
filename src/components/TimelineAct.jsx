@@ -28,6 +28,13 @@ export default function TimelineAct() {
 
     const u = span(h, 0.06, 0.78); // the line finishes drawing before the section ends
     rail.current.style.transform = `scaleY(${u})`;
+
+    // The list can be taller than the screen, so slide it up to keep the tip of the line in view.
+    const list = rail.current.parentElement;
+    const view = list.parentElement.clientHeight;
+    const slide = clamp(u * list.offsetHeight - view * 0.7, 0, Math.max(0, list.offsetHeight - view));
+    list.style.transform = `translateY(${-slide}px)`;
+
     const rows = el.querySelectorAll(".tl-row");
     rows.forEach((row, i) => {
       row.style.setProperty("--reveal", ease(span(u, i / rows.length, (i + 0.5) / rows.length)));
@@ -38,20 +45,22 @@ export default function TimelineAct() {
     <section className="layer" ref={layer} aria-label="Timeline">
       <div className="tl">
         <h2>the timeline / newest first</h2>
-        <ol>
-          <span className="tl-rail" ref={rail} aria-hidden="true" />
-          {experience.map((e) => (
-            <li className="tl-row" key={e.title}>
-              <span className="tl-date">{dates(e)}</span>
-              <i className="tl-dot" aria-hidden="true" />
-              <div className="tl-body">
-                <b>{e.title}</b>
-                <span>{e.org}</span>
-              </div>
-              <em>{e.kind}</em>
-            </li>
-          ))}
-        </ol>
+        <div className="tl-view">
+          <ol>
+            <span className="tl-rail" ref={rail} aria-hidden="true" />
+            {experience.map((e) => (
+              <li className="tl-row" key={e.title}>
+                <span className="tl-date">{dates(e)}</span>
+                <i className="tl-dot" aria-hidden="true" />
+                <div className="tl-body">
+                  <b>{e.title}</b>
+                  <span>{e.org}</span>
+                </div>
+                <em>{e.kind}</em>
+              </li>
+            ))}
+          </ol>
+        </div>
       </div>
     </section>
   );

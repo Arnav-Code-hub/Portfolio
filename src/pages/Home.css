@@ -1,7 +1,7 @@
 /* The track sets how long the scroll is. Make it taller for a slower site. */
 .home-track {
   display: block;
-  height: 1030vh;
+  height: 1165vh;
 }
 
 .home-stage {
