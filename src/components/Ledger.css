@@ -3,7 +3,12 @@
   left: max(16px, 6vw);
   top: 14vh;
   width: min(50vw, 700px);
-  max-height: calc(86vh - var(--bar-h) - 24px);
+}
+
+/* The window the rows slide behind. 64px is the heading plus a gap above the scroll counter. */
+.ledger-view {
+  max-height: calc(86vh - var(--bar-h) - 64px);
+  max-height: calc(100dvh - 14vh - var(--bar-h) - 64px);
   overflow: hidden;
 }
 

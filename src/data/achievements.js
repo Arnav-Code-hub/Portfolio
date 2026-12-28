@@ -20,8 +20,6 @@ export const achievements = [
   // TODO: add more achievements here, keeping the newest at the top
 ];
 
-// Dashed placeholder rows shown after the real ones. Off now that the ledger is full:
-// 7 rows is the most that fits on a short laptop screen. Add one back here, for example
+// Dashed placeholder rows shown after the real ones. None right now. Example:
 //   { title: "your next win goes here", tags: ["slot reserved"] },
-// only if you remove a row above.
 export const reservedSlots = [];

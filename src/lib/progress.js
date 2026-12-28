@@ -10,6 +10,14 @@ export const ease = (t) => t * t * (3 - 2 * t);
 export const span = (p, a, b) => clamp((p - a) / (b - a));
 export const pad = (n, len) => String(n).padStart(len, "0");
 
+// For a list that can be taller than the window around it: slides it up as it plays (u: 0..1),
+// so the newest row stays in view and the last one is fully shown at the end.
+export function slideList(list, u) {
+  const view = list.parentElement.clientHeight;
+  const slide = clamp(u * list.offsetHeight - view * 0.7, 0, Math.max(0, list.offsetHeight - view));
+  list.style.transform = `translateY(${-slide}px)`;
+}
+
 // Interpolate a list of [progress, value] keyframes.
 export function kf(p, keys) {
   if (p <= keys[0][0]) return keys[0][1];

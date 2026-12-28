@@ -3,7 +3,7 @@
 // Entries come from src/data/experience.js. Timing comes from HOLD in src/lib/timeline.js.
 
 import { useRef } from "react";
-import { clamp, ease, span, useFrame } from "../lib/progress.js";
+import { clamp, ease, slideList, span, useFrame } from "../lib/progress.js";
 import { experience } from "../data/experience.js";
 import "./TimelineAct.css";
 
@@ -28,13 +28,7 @@ export default function TimelineAct() {
 
     const u = span(h, 0.06, 0.78); // the line finishes drawing before the section ends
     rail.current.style.transform = `scaleY(${u})`;
-
-    // The list can be taller than the screen, so slide it up to keep the tip of the line in view.
-    const list = rail.current.parentElement;
-    const view = list.parentElement.clientHeight;
-    const slide = clamp(u * list.offsetHeight - view * 0.7, 0, Math.max(0, list.offsetHeight - view));
-    list.style.transform = `translateY(${-slide}px)`;
-
+    slideList(rail.current.parentElement, u);
     const rows = el.querySelectorAll(".tl-row");
     rows.forEach((row, i) => {
       row.style.setProperty("--reveal", ease(span(u, i / rows.length, (i + 0.5) / rows.length)));
